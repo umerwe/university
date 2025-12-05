@@ -1,0 +1,453 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: "Poppins", sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+.header {
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)), url(assets/banner.png);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header .navbar {
+    padding: 40px 5%;
+}
+
+nav img {
+    width: 17rem;
+}
+
+.nav-item {
+    font-size: 1.5rem;
+    color: #ffffff;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.1rem;
+}
+
+.navbar-list {
+    gap: 35px;
+}
+
+.navbar-list li::after {
+    content: '';
+    width: 0%;
+    height: 3px;
+    background-color: #f44336;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.navbar-list li:hover::after {
+    width: 80%;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    width: 88%;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: 7rem;
+    font-weight: 600;
+}
+
+.hero p {
+    font-size: 1.9rem;
+}
+
+.button {
+    font-size: 1.7rem;
+    padding: 15px 50px;
+    background: transparent;
+    color: #ffffff;
+    border: 3px solid #ffffff;
+}
+
+.button:hover {
+    border: 1px solid #6495ed;
+    background-color: #6495ed;
+    transition: 1s;
+}
+
+/* Course Section */
+.course-section {
+    padding: 0px 5%;
+    text-align: center;
+    margin-block: 130px;
+}
+
+.course-top h2 {
+    font-size: 4.5rem;
+    font-weight: 600;
+}
+
+.course-top p {
+    font-size: 2rem;
+    color: #777777;
+    margin-block: 30px 50px;
+}
+
+.course-area {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.course-card {
+    width: 30%;
+    min-height: 400px;
+    line-height: 1.5;
+    background-color: #fff3f3;
+    padding: 30px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.course-card:hover {
+    box-shadow: 0px 0 20px 0px rgba(0, 0, 0, 0.6);
+}
+
+.course-card h3 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.course-card p {
+    font-size: 1.9rem;
+}
+
+/* Campus section */
+.campus-area {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.campus-card {
+    width: 30%;
+}
+
+.campus-card img {
+    width: 100%;
+    border-radius: 15px;
+}
+/* Facilities Section */
+.facility-area {
+    text-align: left;
+    display: flex;
+    gap: 40px;
+}
+
+.facility-area .card {
+    width: 32%;
+    border: none;
+}
+
+.facility-area img {
+    border-radius: 15px;
+}
+
+.facility-area h5 {
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin-block: 20px 10px;
+}
+
+.facility-area p {
+    font-size: 1.9rem;
+    color: #777777;
+}
+
+/* Review section */
+.review-area {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.review-card {
+    width: 49%;
+    min-height: 40vh;
+    display: flex;
+    gap: 40px;
+    text-align: left;
+    background-color: #fff3f3;
+    border-radius: 15px;
+    padding: 50px 30px;
+
+}
+
+.review-card img {
+    width: 65px;
+    border-radius: 50%;
+}
+
+.review-card p {
+    font-size: 1.9rem;
+    color: #777777;
+    margin-bottom: 25px;
+    letter-spacing: 0.1rem;
+}
+
+.review-card h3 {
+    font-size: 2.8rem;
+    font-weight: 600;
+}
+
+/* Contact section */
+.contact-section {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 150px;
+    background: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)), url(assets/banner2.jpg);
+    color: #ffffff;
+    padding-block: 200px;
+}
+
+.contact-text {
+    width: 90%;
+}
+
+.contact-text h1 {
+    font-size: 4.8rem;
+    font-weight: 700;
+    margin-bottom: 70px;
+}
+
+/* Footer section */
+.footer-section {
+    margin-bottom: 0px;
+}
+
+.footer-section a {
+    text-decoration: none;
+    color: #6495ed;
+}
+
+/* ___________ About Section ____________ */
+.sub-header {
+    height: 50vh;
+    background: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)), url(assets/background.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 60%;
+    background-size: cover;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.sub-header .navbar {
+    padding: 40px 5%;
+}
+
+.sub-header h1 {
+    font-size: 5rem;
+}
+
+.about-us {
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 0px 5%;
+}
+
+.about-us-1 {
+    width: 50vw;
+}
+
+.about-us-1 h2 {
+    font-size: 4.5rem;
+    font-weight: 600;
+}
+
+.about-us-1 p {
+    font-size: 2rem;
+    margin-block: 20px;
+    color: #777777;
+}
+
+.about-us-1 button {
+    border: 3px solid #6495ed;
+    background-color: #ffffff;
+    color: #6495ed;
+    padding: 12px 40px;
+    font-size: 1.6rem;
+    transition: 0.5s;
+}
+
+.about-us-1 button:hover {
+    background-color: #6495ed;
+    color: #ffffff;
+}
+
+.about-us-2 {
+    width: 50vw;
+}
+
+.about-us-2 img {
+    width: 100%;
+}
+
+/* ____________ Blog section _____________ */
+.blog-section {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 0% 5%;
+    margin-top: 150px;
+}
+
+.blog-section-1 {
+    width: 58vw;
+}
+
+.blog-section-1 img {
+    width: 58vw;
+    margin-bottom: 50px;
+}
+
+.blog-certificate-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.blog-certificate-section h3 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.blog-comment-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 1px solid #f0f0f0;
+    padding: 30px;
+}
+
+.blog-comment-section h3 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    line-height: 0.1rem;
+}
+
+.blog-comment-section input,
+.blog-comment-section textarea {
+    font-size: 1.7rem;
+    background-color: #f0f0f0;
+    border: none;
+    outline: none;
+    padding: 13px;
+}
+
+.blog-comment-section button {
+    border: 3px solid #6495ed;
+    background-color: #ffffff;
+    color: #6495ed;
+    padding: 12px 40px;
+    font-size: 1.6rem;
+    transition: 0.5s;
+}
+
+.blog-comment-section button:hover {
+    background-color: #6495ed;
+    color: #ffffff;
+}
+
+.blog-categories-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.blog-categories-section div {
+    display: flex;
+    justify-content: space-between;
+    padding: 0% 3%;
+}
+
+.blog-section-2 {
+    width: 42vw;
+}
+
+.blog-section-2 h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    background-color: #f44336;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0px;
+    letter-spacing: 0.1rem;
+    margin-bottom: 40px;
+}
+
+.blog-section p {
+    font-size: 1.9rem;
+    color: #777777;
+}
+
+/* ______________ Contact sectiom _____________ */
+.location {
+    padding: 0px 5%;
+    margin-block: 150px;
+}
+
+iframe {
+    width: 100%;
+    height: 630px;
+}
+
+.contact-us-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+}
+
+.contact-us-1 {
+    width: 40vw;
+}
+
+.contact-us-data {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.contact-us-data h3 {
+    font-size: 2.4rem;
+    font-weight: 400;
+    margin-top: 20px;
+}
+
+.contact-us-data p {
+    font-size: 1.8rem;
+    color: #777777;
+}
+
+.contact-us-2 {
+    width: 45vw;
+}

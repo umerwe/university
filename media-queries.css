@@ -1,0 +1,374 @@
+@media (max-width:1458px) {
+    .hero {
+        gap: 30px;
+    }
+
+    .hero h1 {
+        font-size: 6rem;
+    }
+
+    .button {
+        font-size: 1.5rem;
+        padding: 12px 50px;
+    }
+
+    .course-section {
+        margin-block: 100px;
+    }
+
+    .course-top h2 {
+        font-size: 4rem;
+    }
+
+    .course-top p {
+        font-size: 1.7rem;
+        margin-bottom: 20px 40px;
+    }
+
+    .course-card {
+        width: 27%;
+        padding-bottom: 0px;
+    }
+
+    .course-card h3 {
+        font-size: 2.5rem;
+    }
+
+    .course-card p {
+        font-size: 1.6rem;
+    }
+
+    .facility-area h5 {
+        font-size: 2.6rem;
+    }
+
+    .facility-area p {
+        font-size: 1.7rem;
+    }
+    .review-card img {
+        width: 50px;
+    }
+
+    .review-card p {
+        font-size: 1.6rem;
+    }
+
+    .review-card h3 {
+        font-size: 2.5rem;
+    }
+
+    .sub-header {
+        height: 70vh;
+    }
+
+    .about-us-1 h2 {
+        font-size: 3rem;
+    }
+
+    .about-us-1 p {
+        font-size: 1.5rem;
+    }
+
+    .about-us-1 button {
+        padding: 10px 30px;
+        font-size: 1.4rem;
+    }
+
+    .blog-certificate-section h3 {
+        font-size: 2.5rem;
+    }
+
+    .blog-certificate-section p {
+        font-size: 1.6rem;
+        line-height: 1.5;
+    }
+
+    .blog-section-2 h3 {
+        font-size: 1.7rem;
+    }
+
+    .blog-section p {
+        font-size: 1.6rem;
+        color: #777777;
+    }
+    .contact-us-data h3 {
+        font-size: 2rem;
+    }
+    
+    .contact-us-data p {
+        font-size: 1.6rem;
+    }
+
+}
+
+@media (max-width:1232px) {
+    nav img {
+        width: 15rem;
+    }
+
+    .nav-item {
+        font-size: 1.3rem;
+    }
+
+    .hero h1 {
+        font-size: 5.6rem;
+    }
+
+    .hero p {
+        font-size: 1.7rem;
+    }
+
+    .course-top h2 {
+        font-size: 3rem;
+    }
+
+    .course-top p {
+        font-size: 1.5rem;
+    }
+    .course-card{
+        padding: 40px 10px;
+    }
+
+    .facility-area h5 {
+        font-size: 2.4rem;
+    }
+
+    .facility-area p {
+        font-size: 1.5rem;
+    }
+    .review-card{
+        gap: 20px;
+        padding: 50px 10px;
+    }
+    .review-card img {
+        width: 42px;
+    }
+    .review-card h3 {
+        font-size: 2.2rem;
+    }
+
+    .contact-text h1 {
+        font-size: 4rem;
+    }
+    .location {
+        margin-block: 60px;
+    }
+}
+
+@media (max-width:991px) {
+
+    nav .offcanvas {
+        background-color: #f44336;
+    }
+    .hero h1 {
+        font-size: 5.5rem;
+    }
+
+    .hero p {
+        font-size: 1.6rem;
+    }
+
+    .course-top h2 {
+        font-size: 3.7rem;
+    }
+
+    .course-top p {
+        font-size: 1.6rem;
+    }
+
+    .facility-area h5 {
+        font-size: 2.2rem;
+    }
+
+    .facility-area p {
+        font-size: 1.6rem;
+    }
+
+    .review-card h3 {
+        font-size: 1.8rem;
+    }
+
+    .sub-header .blog-heading {
+        font-size: 3.2rem;
+    }
+
+    .blog-comment-section h3 {
+        font-size: 1.8rem;
+    }
+
+    .blog-comment-section input,
+    .blog-comment-section textarea {
+        font-size: 1.5rem;
+    }
+    .blog-comment-section button {
+        padding: 8px 30px;
+        font-size: 1.4rem;
+    }
+
+    .blog-section-2 h3 {
+        font-size: 1.5rem;
+    }
+
+    .blog-section p {
+        font-size: 1.4rem;
+        color: #777777;
+    }
+    .contact-us-data h3 {
+        font-size: 1.6rem;
+    }
+
+}
+
+@media (max-width:767px) {
+    .course-section {
+        padding: 0px 8%;
+    }
+
+    .course-area {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .course-card {
+        width: 100%;
+        min-height: 200px;
+        padding: 40px 40px 0px;
+    }
+
+    .campus-area {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .campus-card {
+        width: 80%;
+        margin: auto;
+    }
+
+    .facility-area {
+        flex-direction: column;
+    }
+
+    .facility-area .card {
+        width: 100%;
+    }
+
+    .review-area {
+        flex-direction: column;
+    }
+    .review-card{
+        width: 100%;
+        min-height: 20vh;
+    }
+    .contact-text h1 {
+        font-size: 3rem;
+    }
+
+    .sub-header h1 {
+        font-size: 4rem;
+    }
+
+    .about-us {
+        flex-direction: column;
+        margin-top: 90px;
+    }
+
+    .about-us-1 {
+        width: 100%;
+    }
+
+    .about-us-1 button {
+        padding: 8px 25px;
+        font-size: 1.3rem;
+    }
+
+    .about-us-2 {
+        margin: auto;
+        width: 90%;
+    }
+
+    .blog-section {
+        flex-direction: column;
+        padding: 0px 10%;
+    }
+
+    .blog-section-1 {
+        width: 100%;
+    }
+
+    .blog-section-1 img {
+        width: 100%;
+    }
+
+    .blog-certificate-section h3 {
+        font-size: 2.3rem;
+    }
+    .blog-section-2{
+        width: 100%;
+    }
+    .contact-us-section{
+        flex-direction: column;
+    }
+    .contact-us-1{
+        width: 80%;
+        margin: auto;
+    }
+    .contact-us-2{
+        width: 100%;
+        padding: 0px 20px;
+    }
+}
+
+@media (max-width:467px) {
+    .hero h1 {
+        font-size: 4rem;
+    }
+    .hero button {
+        font-size: 1.3rem;
+        padding: 10px 20px;
+    }
+    .course-card{
+        padding: 40px 10px;
+    }
+    .review-card img {
+        width: 35px;
+    }
+    .review-card h3 {
+        font-size: 1.5rem;
+    }
+
+    .contact-text h1 {
+        font-size: 2.6rem;
+    }
+
+    .sub-header .blog-heading {
+        font-size: 2.5rem;
+    }
+    .blog-comment-section{
+        padding: 30px 10px;
+    }
+    .blog-comment-section h3 {
+        font-size: 1.6rem;
+    }
+    .blog-comment-section input,
+    .blog-comment-section textarea {
+        font-size: 1.3rem;
+    }
+    .contact-us-1{
+        width: 90%;
+    }
+    .contact-us-data i{
+        width:20px;
+    }
+    .contact-us-data h3 {
+        font-size: 1.3rem;
+    }
+    
+    .contact-us-data p {
+        font-size: 1.3rem;
+    }
+    .location {
+        margin-block: 30px;
+    }
+}
